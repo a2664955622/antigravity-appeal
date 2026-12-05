@@ -79,7 +79,7 @@
 >
 > 8:06:18 AM Harish: I understand you are facing issue with anti-gravity and you are getting an error as there was a restriction due to violation of terms of services.
 >
-> 8:06:20 AM XXXX: for fuck's sake, release it right now! i cant get any work done!
+> 8:06:20 AM XXXX: for fuck's sake, release it right now! i cant get any work done! //生气
 >
 > 8:06:37 AM Harish: I am placing your chat on hold for 2 to 3 minutes while I look into your issue and help you further.
 >
@@ -171,7 +171,7 @@
 >
 > 8:51:01 AM Asha: I completely understand how urgent this is, and I have noted the urgency for our specialist team.
 >
-> 8:51:36 AM XXXX: Damn it, I swear I will not use any third-party tools or proxies again — please release it as soon as possible! 24 business hours is way too long for me!
+> 8:51:36 AM XXXX: Damn it, I swear I will not use any third-party tools or proxies again — please release it as soon as possible! 24 business hours is way too long for me! //我发誓我不会再使用任何第三方工具拓展等
 >
 > 8:53:22 AM Asha: I will try my best to
 >
